@@ -1,0 +1,429 @@
+
+/* =================================
+   AMNA WASEEM - PORTFOLIO WEBSITE
+   ================================= */
+
+/* BASIC SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1020;
+    color: #ffffff;
+    line-height: 1.7;
+}
+
+:root {
+    --purple: #9b72ff;
+    --blue: #48a9ff;
+    --card: #151d32;
+    --muted: #b5bdd0;
+}
+
+/* NAVIGATION */
+
+header {
+    background: #10182b;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #26304b;
+}
+
+.navbar {
+    max-width: 1150px;
+    margin: auto;
+    padding: 18px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--purple);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 22px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #d7dcec;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--purple);
+}
+
+.menu-toggle {
+    display: none;
+    color: white;
+    background: transparent;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+    max-width: 1150px;
+    margin: auto;
+    padding: 90px 25px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.small-heading {
+    color: var(--blue);
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.section-heading h2 {
+    font-size: 35px;
+    margin-top: 8px;
+}
+
+.section-heading h2 span {
+    color: var(--purple);
+}
+
+.section-description {
+    color: var(--muted);
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* HOME SECTION */
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.intro {
+    color: var(--blue);
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 65px;
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: var(--purple);
+}
+
+.hero h2 {
+    font-size: 23px;
+    color: #d6dcf0;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    color: var(--muted);
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 23px;
+    background: linear-gradient(90deg, #8155ef, #398fe8);
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    opacity: 0.9;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid var(--purple);
+}
+
+.hero-profile {
+    text-align: center;
+    color: var(--muted);
+}
+
+.profile-circle {
+    width: 260px;
+    height: 260px;
+    margin: auto auto 20px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 75px;
+    font-weight: bold;
+    color: white;
+    background: linear-gradient(135deg, #8656ef, #287cc9);
+    box-shadow: 0 0 55px #7552d655;
+    border: 7px solid #252c47;
+}
+
+.profile-subtitle {
+    color: var(--purple);
+}
+
+/* INFORMATION CARDS */
+
+.about-card,
+.info-card {
+    background: var(--card);
+    border: 1px solid #273451;
+    border-radius: 14px;
+    padding: 30px;
+    max-width: 900px;
+    margin: auto;
+    color: var(--muted);
+}
+
+.about-card p,
+.info-card p {
+    margin-bottom: 15px;
+}
+
+.info-card h3 {
+    color: white;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.highlight {
+    color: var(--blue);
+    font-weight: bold;
+}
+
+/* SKILLS */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.skill-card {
+    background: var(--card);
+    border: 1px solid #273451;
+    border-radius: 12px;
+    padding: 25px 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--purple);
+}
+
+.skill-card h3 {
+    color: white;
+    margin-bottom: 8px;
+}
+
+.skill-card p {
+    color: var(--blue);
+    font-size: 14px;
+}
+
+/* PROJECTS */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.project-card {
+    background: var(--card);
+    padding: 28px;
+    border: 1px solid #273451;
+    border-radius: 14px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--purple);
+}
+
+.project-card h3 {
+    color: white;
+    margin: 15px 0;
+}
+
+.project-card p {
+    color: var(--muted);
+    margin-bottom: 15px;
+}
+
+.project-status {
+    color: #f5c86b;
+    font-size: 12px;
+    border: 1px solid #80652c;
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+
+.project-card .tech-stack {
+    color: var(--blue);
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+/* CONTACT */
+
+.contact-card {
+    text-align: center;
+}
+
+.contact-card h3 {
+    color: var(--purple);
+}
+
+/* FOOTER */
+
+footer {
+    background: #10182b;
+    padding: 35px 20px;
+    text-align: center;
+    border-top: 1px solid #273451;
+    color: var(--muted);
+}
+
+footer p {
+    margin: 8px 0;
+}
+
+footer a {
+    display: inline-block;
+    color: var(--purple);
+    margin-top: 12px;
+    text-decoration: none;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+}
+
+@media (max-width: 650px) {
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        padding: 20px 0 5px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 65px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .hero h2 {
+        font-size: 19px;
+    }
+
+    .profile-circle {
+        width: 190px;
+        height: 190px;
+        font-size: 55px;
+    }
+
+    .skills-grid,
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 65px 20px;
+    }
+
+    .section-heading h2 {
+        font-size: 29px;
+    }
+}
